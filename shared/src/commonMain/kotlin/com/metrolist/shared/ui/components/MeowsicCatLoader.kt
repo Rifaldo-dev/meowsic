@@ -49,15 +49,15 @@ import kotlin.math.PI
 import kotlin.math.sin
 
 object MeowsicPalette {
-    val WarmCoral = Color(0xFFE07A5F)
-    val ChampagneGold = Color(0xFFF6C28B)
-    val SoftPeach = Color(0xFFFFB5A7)
-    val SpotifyEmerald = Color(0xFF1ED760)
-    val VelvetEspresso = Color(0xFF1C1614)
-    val EspressoCard = Color(0xDD261D19)
-    val WarmCreamCard = Color(0xE8FFF6EE)
+    val WarmCoral = Color(0xFFFF9F43)
+    val ChampagneGold = Color(0xFFFFC98B)
+    val SoftPeach = Color(0xFFFFB878)
+    val SpotifyEmerald = Color(0xFFA78BFA)
+    val VelvetEspresso = Color(0xFF0F0D12)
+    val EspressoCard = Color(0xEE1E1A24)
+    val WarmCreamCard = Color(0xE8F5F0EB)
     val GlassBorderLight = Color(0x3DFFFFFF)
-    val GlassBorderWarm = Color(0x55F6C28B)
+    val GlassBorderWarm = Color(0x55FF9F43)
 }
 
 /**

@@ -44,7 +44,7 @@ import com.metrolist.shared.utils.artworkColors
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
 
-val DefaultThemeColor = Color(0xFFE07A5F)
+val DefaultThemeColor = Color(0xFFFF9F43)
 
 private val MeowsicWarmPastelLightScheme =
     lightColorScheme(
@@ -77,31 +77,31 @@ private val MeowsicWarmPastelLightScheme =
 
 private val MeowsicVelvetEspressoDarkScheme =
     darkColorScheme(
-        primary = Color(0xFFF4A27E),
-        onPrimary = Color(0xFF3B1508),
-        primaryContainer = Color(0xFF5C2D1E),
-        onPrimaryContainer = Color(0xFFFFDCCB),
-        secondary = Color(0xFFE6C2A5),
+        primary = Color(0xFFFF9F43),
+        onPrimary = Color(0xFF2B1600),
+        primaryContainer = Color(0xFF4F2B00),
+        onPrimaryContainer = Color(0xFFFFDFC0),
+        secondary = Color(0xFFE8C1A0),
         onSecondary = Color(0xFF362115),
-        secondaryContainer = Color(0xFF473126),
-        onSecondaryContainer = Color(0xFFFFE5D2),
-        tertiary = Color(0xFF1ED760),
-        onTertiary = Color(0xFF062912),
-        tertiaryContainer = Color(0xFF164226),
-        onTertiaryContainer = Color(0xFFB5F5C8),
-        background = Color(0xFF16100D),
-        onBackground = Color(0xFFFFF2E8),
-        surface = Color(0xFF16100D),
-        onSurface = Color(0xFFFFF2E8),
-        surfaceVariant = Color(0xFF33251F),
-        onSurfaceVariant = Color(0xFFD9C0B0),
-        surfaceContainerLowest = Color(0xFF110C0A),
-        surfaceContainerLow = Color(0xFF1D1512),
-        surfaceContainer = Color(0xFF261C17),
-        surfaceContainerHigh = Color(0xFF31241E),
-        surfaceContainerHighest = Color(0xFF3D2E27),
-        outline = Color(0xFF967B6C),
-        outlineVariant = Color(0xFF4E3B31),
+        secondaryContainer = Color(0xFF3B2B22),
+        onSecondaryContainer = Color(0xFFFFE6D0),
+        tertiary = Color(0xFFA78BFA),
+        onTertiary = Color(0xFF1F1240),
+        tertiaryContainer = Color(0xFF362666),
+        onTertiaryContainer = Color(0xFFE9E0FF),
+        background = Color(0xFF0F0D12),
+        onBackground = Color(0xFFF5F0EB),
+        surface = Color(0xFF0F0D12),
+        onSurface = Color(0xFFF5F0EB),
+        surfaceVariant = Color(0xFF26212C),
+        onSurfaceVariant = Color(0xFF9E96A3),
+        surfaceContainerLowest = Color(0xFF0A080D),
+        surfaceContainerLow = Color(0xFF16131A),
+        surfaceContainer = Color(0xFF1E1A24),
+        surfaceContainerHigh = Color(0xFF27222E),
+        surfaceContainerHighest = Color(0xFF312B3A),
+        outline = Color(0xFF6B6273),
+        outlineVariant = Color(0xFF383140),
     )
 
 /** Not static: only the player reads it, and a static local would recompose the whole app on each track change. */

@@ -78,23 +78,23 @@ fun MeowsicHomeHeroCard(
             Brush.linearGradient(
                 colors =
                     listOf(
-                        Color(0xFF2B201C).copy(alpha = cardAlpha),
-                        Color(0xFF1F1715).copy(alpha = cardAlpha),
-                        Color(0xFF33231D).copy(alpha = cardAlpha),
+                        Color(0xFF27222E).copy(alpha = cardAlpha),
+                        Color(0xFF1E1A24).copy(alpha = cardAlpha),
+                        Color(0xFF141118).copy(alpha = cardAlpha),
                     ),
             )
         } else {
             Brush.linearGradient(
                 colors =
                     listOf(
-                        Color(0xFFFFF3E8),
-                        Color(0xFFFCE6D5),
-                        Color(0xFFF8DCC8),
+                        Color(0xFFFFF5EC),
+                        Color(0xFFFFE8D6),
+                        Color(0xFFFFD8BC),
                     ),
             )
         }
 
-    val primaryText = if (isDark || glassActive) Color(0xFFFFF5EC) else Color(0xFF2D1E18)
+    val primaryText = if (isDark || glassActive) Color(0xFFF5F0EB) else Color(0xFF2D1E18)
     val secondaryText = if (isDark || glassActive) MeowsicPalette.ChampagneGold.copy(alpha = 0.88f) else Color(0xFF7B5444)
     val pillBg = if (isDark || glassActive) Color.White.copy(alpha = 0.08f) else Color(0xFF2D1E18).copy(alpha = 0.06f)
     val pillBorder = if (isDark || glassActive) Color.White.copy(alpha = 0.14f) else Color(0xFF2D1E18).copy(alpha = 0.10f)
